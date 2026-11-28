@@ -31,7 +31,7 @@ validates the full audit workspace through the public CLI. The earlier
 [Upwork product-launch tutorial](https://expectedparrot.github.io/flyvbjerg/upwork-product-launches.html)
 remains available as a secondary example of the intake-first workflow.
 
-Planning a study with Flyvbjerg? Read the [workflow guide](PRACTICE.md) before drafting the plan. It is available before installation.
+Run `flyvbjerg guide` for the workflow and `flyvbjerg next` in the project directory for the next step. The [workflow guide](PRACTICE.md) is also available before installation.
 
 ## Copy and paste into a coding agent
 

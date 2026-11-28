@@ -7,7 +7,6 @@ from typing import Any, Callable
 
 import typer
 from typer.main import get_command
-from typer._click.exceptions import Exit as ClickExit
 from typer._click.exceptions import UsageError as ClickUsageError
 
 from . import __version__
@@ -629,7 +628,7 @@ def main() -> None:
         envelope = Envelope(command="flyvbjerg", status="error", errors=[{"code": "USAGE_ERROR", "message": exc.format_message(), "hint": "Run `flyvbjerg --help` or the command's `--help`."}])
         typer.echo(json.dumps(envelope.to_dict(), ensure_ascii=False))
         raise SystemExit(1) from None
-    except ClickExit as exc:
+    except typer.Exit as exc:
         raise SystemExit(exc.exit_code) from None
 
 
